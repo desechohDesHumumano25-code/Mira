@@ -23,3 +23,9 @@ Mira displays a configurable crosshair at the center of the Windows screen. It i
 Settings are saved to `mira_config.json`. Exclusive full-screen mode and compatibility with all games are not guaranteed.
 
 SHA-256 (ZIP): `e2d4511db5032d33199c8092d27050dabef720d83cf13dca8cb32b0791a28282`
+
+## Licencia / License
+
+[PolyForm Noncommercial 1.0.0](LICENSE). Puedes usar, modificar y compartir Mira sin fines comerciales, conservando la línea `Required Notice` que nombra a Sax.
+
+You may use, change and share Mira for noncommercial purposes, keeping the `Required Notice` line that credits Sax.
